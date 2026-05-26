@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdf3e7; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    position: relative;
+    padding: 20px;
+}
+
+.circle {
+    position: absolute;
+    border: 15px solid #f6dcc4;
+    border-radius: 50%;
+    z-index: 1;
+}
+.circle-top-left {
+    width: 140px;
+    height: 140px;
+    top: 8%;
+    left: 4%;
+}
+.circle-bottom-right {
+    width: 100px;
+    height: 100px;
+    bottom: 5%;
+    right: 5%;
+}
+
+.showcase-container {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.content-side {
+    padding-left: 20px;
+}
+
+.main-title {
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: #1e293b;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin-bottom: 24px;
+}
+
+.main-title .highlight {
+    color: #f2994a; 
+}
+
+.description {
+    font-size: 1.15rem;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 480px;
+}
+
+.badge-container {
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    gap: 12px;
+}
+
+.ms-word-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #2b579a;  
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgba(43, 87, 154, 0.3);
+}
+
+.w-symbol {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.badge-text {
+    font-size: 0.95rem;
+    color: #334155;
+}
+
+
+.mockup-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portfolio-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 1 / 1.35; 
+    border-radius: 8px;
+    box-shadow: 0 25px 50px -12px rgba(242, 153, 74, 0.15), 
+                0 4px 25px 0 rgba(0, 0, 0, 0.04);
+    position: relative;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.card-accent-arc {
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    width: 90px;
+    height: 90px;
+    border: 6px solid #f2994a;
+    border-radius: 50%;
+}
+
+.small-hexagon-orange {
+    position: absolute;
+    bottom: 22%;
+    left: 8%;
+    width: 24px;
+    height: 24px;
+    background-color: #f2994a;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.grid-dots-top {
+    position: absolute;
+    top: 10%;
+    right: 6%;
+    width: 35px;
+    height: 50px;
+    background-image: radial-gradient(#cbd5e1 2px, transparent 2.5px);
+    background-size: 8px 10px;
+}
+
+.grid-dots-bottom {
+    position: absolute;
+    bottom: 20%;
+    right: 6%;
+    width: 35px;
+    height: 50px;
+    background-image: radial-gradient(#cbd5e1 2px, transparent 2.5px);
+    background-size: 8px 10px;
+}
+
+.card-header {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.card-title {
+    font-size: 1.95rem;
+    font-weight: 700;
+    color: #f2994a;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.card-subtitle {
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: #475569;
+    letter-spacing: 0.5px;
+}
+
+.hexagon-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px 0;
+}
+
+.hexagon {
+    width: 220px;
+    height: 240px;
+    background-color: #e2e8f0;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    position: relative;
+}
+
+.hexagon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transform: scale(1.05);
+}
+
+.card-footer {
+    text-align: center;
+}
+
+.author-name {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.contact-strip {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.2px;
+}
+
+@media (max-width: 868px) {
+    body {
+        padding: 40px 24px;
+    }
+    
+    .showcase-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        text-align: center;
+    }
+
+    .content-side {
+        padding-left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-title {
+        font-size: 2.5rem;
+    }
+
+    .description {
+        margin-bottom: 25px;
+    }
+
+    .circle {
+        display: none; 
+    }
+}
